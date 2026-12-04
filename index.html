@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil | Mathis Guenaoui</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar container" aria-label="Navigation principale">
+      <a class="navbar-brand" href="index.html">Mathis Guenaoui</a>
+      <button class="btn btn-outline bouton-menu" id="bouton-menu" type="button" aria-label="Menu" aria-controls="navigation" aria-expanded="false">☰</button>
+      <div class="navigation" id="navigation">
+        <ul class="navbar-nav flex-row flex-wrap">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <button class="btn btn-outline" id="bouton-theme" type="button">Mode sombre</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="presentation">
+      <img class="portrait" src="assets/mathis-guenaoui.png" alt="Portrait de Mathis Guenaoui">
+
+      <div>
+        <p class="parcours">Étudiant en Bachelor 1 · ECE Paris</p>
+        <h1>Mathis Guenaoui</h1>
+        <p>Je suis en première année de Bachelor en informatique et intelligence artificielle à l’ECE Paris. J’aime passer d’une idée à une première version que je peux tester, qu’il s’agisse d’une page web ou d’un programme en C. Ce portfolio rassemble mes premiers projets.</p>
+        <div class="actions-accueil">
+          <a class="btn btn-solid" href="projets.html">Voir mes projets</a>
+          <a class="btn btn-outline" href="assets/cv-mathis-guenaoui.pdf" target="_blank" rel="noopener">Consulter mon CV</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="competences">
+      <h2>Compétences en cours d’acquisition</h2>
+      <ul class="liste-competences">
+        <li title="HTML"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="#e88972" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h22l-2 23-9 4-9-4z"/><path d="M11 9h11l-1 6h-9l1 7 3 1 4-1 .5-3"/></svg><small>HTML</small></li>
+        <li title="CSS"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="#8ab7fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h22l-2 23-9 4-9-4z"/><path d="M10 9h12l-1 6H12m0 4 1 3 3 1 4-1 1-7"/></svg><small>CSS</small></li>
+        <li title="Bootstrap"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="#c4a8f3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="24" height="22" rx="6"/><path d="M12 10h5a3 3 0 0 1 0 6h-5m0-6v12h6a3 3 0 0 0 0-6h-6"/></svg><small>Bootstrap</small></li>
+        <li title="JavaScript"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="#f0cd76" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="24" height="24" rx="4"/><path d="M13 12v8q0 4-5 2m14-9q-5-3-5 2c0 2 6 2 6 5q0 5-6 2"/></svg><small>JavaScript</small></li>
+        <li title="Programmation en C"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="#a6dbc5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 3 11 6v14l-11 6-11-6V9z"/><path d="M21 12a6 6 0 1 0 0 8"/></svg><small>Langage C</small></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="logos-footer">
+        <a href="https://www.ece.fr/" aria-label="ECE Paris">
+          <img class="logo-ece" src="assets/logo-ece.svg" alt="">
+          <img class="logo-ece-clair" src="assets/logo-ece-clair.svg" alt="">
+        </a>
+        <a href="https://www.linkedin.com/in/mathis-guenaoui-6b1362347" aria-label="Mon LinkedIn">
+          <span class="logo-linkedin" aria-hidden="true">in</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

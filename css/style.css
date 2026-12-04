@@ -1,0 +1,390 @@
+/* CSS 1 — Variables, sélecteurs et box model */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light;
+  --principal: #215747;
+  --texte-bouton: #fff;
+  --fonce: #143b30;
+  --texte: #232d29;
+  --fond: #f7f6f1;
+  --surface: #ffffff;
+  --bordure: #d7ded8;
+  --bordure-champ: #87988f;
+}
+
+.theme-sombre {
+  color-scheme: dark;
+  --principal: #a6dbc5;
+  --fonce: #c4ead9;
+  --texte-bouton: #16241f;
+  --texte: #e8efeb;
+  --fond: #141a18;
+  --surface: #202a26;
+  --bordure: #394841;
+  --bordure-champ: #768a80;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--fond);
+  color: var(--texte);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+header, footer {
+  background-color: var(--surface);
+}
+
+header {
+  border-bottom: 1px solid var(--bordure);
+}
+
+.navbar, main.container, footer .container {
+  max-width: 960px;
+  padding-right: 24px;
+  padding-left: 24px;
+}
+
+.navbar {
+  padding-top: 16px;
+  padding-bottom: 16px;
+  background-color: var(--surface);
+}
+
+.navbar .navbar-brand, .parcours, .technologies {
+  color: var(--principal);
+  font-weight: bold;
+}
+
+.navbar .nav-link {
+  color: var(--texte);
+}
+
+.navbar .nav-link:hover, .navbar .nav-link.active {
+  color: var(--principal);
+  text-decoration: underline;
+}
+
+main.container {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+h1 {
+  margin-bottom: 16px;
+  font-size: 3.25rem;
+  line-height: 1.1;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.card {
+  color: var(--texte);
+  background-color: var(--surface);
+  border: 1px solid var(--bordure);
+  border-radius: 16px;
+}
+
+.card-body {
+  padding: 24px;
+}
+
+.card a:not(.btn) {
+  color: var(--principal);
+}
+
+.form-control, .form-control:focus {
+  color: var(--texte);
+  background-color: var(--surface);
+  border: 1px solid var(--bordure-champ);
+}
+
+.form-control:focus {
+  border-color: var(--principal);
+  outline: 2px solid var(--principal);
+  outline-offset: 2px;
+}
+
+.portrait {
+  width: 196px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center bottom;
+  border-radius: 12px;
+}
+
+.competences {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid var(--bordure);
+}
+
+.liste-competences {
+  justify-content: center;
+  padding-left: 0;
+  list-style: none;
+}
+
+.liste-competences li {
+  padding: 6px 12px;
+  border: 1px solid var(--bordure);
+  border-radius: 16px;
+  background-color: var(--surface);
+}
+
+.btn-solid {
+  color: var(--texte-bouton);
+  background-color: var(--principal);
+  border-color: var(--principal);
+}
+
+.btn-solid:hover, .btn-solid:focus, .btn-outline:hover {
+  color: var(--texte-bouton);
+  background-color: var(--fonce);
+  border-color: var(--fonce);
+}
+
+.navbar .bouton-menu {
+  display: none;
+}
+
+.btn-outline {
+  color: var(--principal);
+  border: 1px solid var(--principal);
+}
+
+.theme-sombre #bouton-theme {
+  color: var(--texte-bouton);
+  background-color: var(--principal);
+  border-color: var(--principal);
+}
+
+.theme-sombre #bouton-theme:hover,
+.theme-sombre #bouton-theme:focus-visible {
+  background-color: var(--fonce);
+  border-color: var(--fonce);
+}
+
+footer {
+  padding-top: 18px;
+  padding-bottom: 18px;
+  border-top: 1px solid var(--bordure);
+}
+
+footer p {
+  margin: 0;
+}
+
+/* CSS 2 — Flexbox */
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main.container {
+  flex: 1;
+}
+
+.navbar {
+  justify-content: space-between;
+}
+
+.navbar, .navigation, .navbar-nav, .presentation, .liste-competences {
+  display: flex;
+  align-items: center;
+}
+
+.navbar, .navigation, .navbar-nav, .liste-competences {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.presentation {
+  gap: 32px;
+}
+
+.portrait {
+  flex-shrink: 0;
+}
+
+.projet .card-body, form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.projet a {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+form button {
+  padding: 10px 24px;
+  border: 0;
+  align-self: flex-end;
+}
+
+/* CSS 3 — Images fluides et adaptation mobile */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 767.98px) {
+  .navbar .bouton-menu {
+    display: inline-flex;
+  }
+
+  .navbar .navigation {
+    display: none;
+    width: 100%;
+    padding-top: 12px;
+    border-top: 1px solid var(--bordure);
+  }
+
+  .navbar .navigation.ouverte {
+    display: flex;
+  }
+
+  .navigation, .navigation .navbar-nav, .presentation {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  main.container {
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+
+  .portrait {
+    width: 138px;
+  }
+}
+
+.actions-accueil {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.liste-competences li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 128px;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 1rem;
+}
+
+.repere-skill {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 6px;
+  color: #fff;
+  background-color: #215747;
+  font-size: .85rem;
+  font-weight: bold;
+}
+
+.repere-skill.html { background-color: #9e361b; }
+.repere-skill.css { background-color: #245898; }
+.repere-skill.bs { background-color: #6239a8; }
+.repere-skill.js { background-color: #775a00; }
+
+.coordonnees {
+  margin-bottom: 0;
+  overflow-wrap: anywhere;
+}
+
+.coordonnees dd {
+  margin-bottom: 16px;
+}
+
+.coordonnees dd:last-child {
+  margin-bottom: 0;
+}
+
+footer a {
+  color: var(--principal);
+  text-decoration: underline;
+}
+
+.logos-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.logos-footer a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logos-footer img {
+  width: 58px;
+  max-height: 34px;
+}
+
+.logo-ece-clair, .theme-sombre .logo-ece {
+  display: none;
+}
+
+.theme-sombre .logo-ece-clair {
+  display: block;
+}
+
+.logo-linkedin {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  background-color: #0a66c2;
+  color: #fff;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.liste-competences li {
+  min-width: 0;
+  width: 66px;
+  height: 66px;
+  padding: 14px;
+  background-color: #202a26;
+}
+
+.liste-competences svg {
+  display: block;
+  width: 34px;
+  height: 34px;
+}
+
+.liste-competences li {
+  width: 108px;
+  height: auto;
+  min-height: 92px;
+  gap: 7px;
+  padding: 10px 6px;
+  text-align: center;
+}
+.liste-competences small { color: #e8efeb; font-size: .82rem; }
